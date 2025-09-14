@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    font-family: "Inter", sans-serif;
+    background-color: rgb(252, 251, 251);
+    color: black;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-direction: column;
+}
+
+.top {
+    background-color: white;
+    padding-inline: 50px;
+    padding-block: 20px;
+    box-shadow: 0 0 3px rgba(0,0,0,0.20);
+    z-index: 1;
+}
+
+.top ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 0;
+    list-style-type: none;
+}
+
+li {
+    cursor: pointer;
+}
+
+.logo {
+    font-size: 1.5rem;
+    position: relative;
+}
+
+.logo span {
+    font-size: 1.2rem;
+    position: absolute;
+    top: 2px;
+    left: 40px;
+}
+
+.clear {
+    font-size: 1rem;
+    color: red;
+    position: relative;
+}
+
+.text {
+    display: none;
+    font-size: .7rem;
+    background-color: whitesmoke;
+    padding: 5px;
+    border-radius: 4px;
+    position: absolute;
+    right: 25px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.chats {
+    flex: 0.5;
+    display: flex;
+    flex-direction: column; 
+    padding: 20px;
+    gap: 6px;
+    overflow-y: auto;        
+    background: #fafafa;
+    transition: flex 0.3s ease-in-out;
+}
+
+.chats h2 {
+    margin-top: 100px;
+    font-size: 2.2rem;
+    font-weight: 400;
+}
+
+.type-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.type-area input {
+    border: 1px solid rgba(0,0,0,0.25);
+    border-radius: 50px;
+    max-width: 90%;
+    width: 600px;
+    padding: 15px 50px 15px 20px;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+}
+
+.type-area input::placeholder {
+    font-family: "Inter", sans-serif;
+    color: rgb(172, 170, 170);
+    font-weight: 300;
+}
+
+.type-area input:focus {
+    outline: none;
+}
+
+.type-area button {
+    position: absolute;
+    right: calc(50% - 280px); 
+    top: 50%;
+    transform: translateY(-50%);
+    transition: background 0.3s ease, transform 0.2s ease;
+    cursor: pointer;
+    position: absolute;
+    border: none;
+    background-color: rgb(43, 43, 43);
+    color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.type-area button:hover {
+    background-color: rgba(9, 9, 9, 1);
+}
+
+.message {
+    margin: 5px 0;
+    padding: 12px 16px;
+    max-width: 70%;
+    line-height: 1.4;
+    word-wrap: break-word;
+    font-size: 0.95rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+
+.user {
+    margin-left: auto;
+    background: #007bff;
+    color: white;
+    display: block;
+    border-radius: 18px 18px 0 18px;
+}
+
+.bot {
+    margin-right: auto;
+    background: #f1f1f1;
+    color: black;
+    display: block;
+    border-radius: 18px 18px 18px 0;
+}
+
+.typing {
+    display: flex;
+    gap: 4px;
+    padding: 10px 14px;
+    background: #f1f1f1;
+    border-radius: 18px 18px 18px 0;
+    width: fit-content;
+}
+
+.typing span {
+  width: 8px;
+  height: 8px;
+  background: #555;
+  border-radius: 50%;
+  display: inline-block;
+  animation: blink 1.2s infinite ease-in-out;
+}
+
+@keyframes blink {
+  0%, 80%, 100% { opacity: 0.2; }
+  40% { opacity: 1; }
+}
